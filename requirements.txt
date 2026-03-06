@@ -1,0 +1,4 @@
+github-copilot-sdk
+asyncio
+aiohttp
+fabric-data-agent-sdk
